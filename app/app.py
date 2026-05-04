@@ -12,7 +12,7 @@ def init_pipeline():
 
 pipeline = init_pipeline()
 
-st.title("Anime Recommender System")
+st.title("Otaku Recommender")
 
 query = st.text_input("Enter your anime prefernces eg. : light hearted anime with school settings")
 if query:
